@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "name": "Product 1",
+      "price": 100,
+      "description": "This is the first product",
+      "image": "https://via.placeholder.com/150",
+      "rating": {
+        "stars": 4.5,
+        "count": 100
+      },
+      "category": "Electronics",
+      "stock": 100,
+      "brand": "Brand 1",
+      "color": "Red",
+      "size": "M",
+      "material": "Leather",
+      "style": "Casual",
+      "type": "Shirt"
+    },
+    {
+      "name": "Product 2",
+      "price": 200,
+      "description": "This is the second product",
+      "image": "https://via.placeholder.com/150",
+      "rating": {
+        "stars": 4.5,
+        "count": 100
+      },
+      "category": "Electronics",
+      "stock": 100,
+      "brand": "Brand 2",
+      "color": "Blue",
+      "size": "L",
+      "material": "Cotton",
+      "style": "Formal",
+      "type": "T-Shirt"
+    }
+  ]
+}
