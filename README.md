@@ -45,7 +45,7 @@ Learn the fundamentals of Node.js, including:
 - NPM ecosystem
 - Use cases and best practices
 
-[View Documentation →](./01-Introduction-to-Node.js/Introduction-to-Node.js.md)
+[View Documentation →](./01-introduction-to-node.js/introduction-to-node.md)
 
 ---
 
@@ -75,7 +75,7 @@ Learn how to interact with the file system in Node.js:
 - Callbacks and error handling
 - When to use each approach
 
-[View Documentation →](./02-Reading-and-Writing-Files/Reading-and-Writing-Files.md)
+[View Documentation →](./02-reading-and-writing-files/reading-and-writing-files.md)
 
 ---
 
@@ -105,7 +105,7 @@ Build your first HTTP server using Node.js:
 - Status codes and headers
 - `res.writeHead()` and `res.end()`
 
-[View Documentation →](./03-Creating-web-server/Creating-web-server.md)
+[View Documentation →](./03-creating-web-server/creating-web-server.md)
 
 ---
 
@@ -136,7 +136,7 @@ Create a simple REST API that serves JSON data:
 - Content-Type headers
 - Synchronous vs Asynchronous data loading
 
-[View Documentation →](./04-Building-simple-api/Building-simple-api.md)
+[View Documentation →](./04-building-simple-api/building-simple-api.md)
 
 ---
 
@@ -166,7 +166,7 @@ Learn how to extract data from URLs:
 - `new URL()` constructor
 - Extracting dynamic route segments
 
-[View Documentation →](./05-Parsing-variables-from-url/Parsing-variables-from-url.md)
+[View Documentation →](./05-parsing-variables-from-url/parsing-variables-from-url.md)
 
 ---
 
@@ -199,37 +199,37 @@ Master Node Package Manager:
 - `node_modules` and `package-lock.json`
 - Version ranges and semantic versioning
 
-[View Documentation →](./06-Introduction-to-NPM/Introduction-to-NPM.md)
+[View Documentation →](./06-introduction-to-npm/introduction-to-npm.md)
 
 ## Project Structure
 
 ```
 nodejs-learning/
-├── 01-Introduction-to-Node.js/
-│   └── Introduction-to-Node.js.md
-├── 02-Reading-and-Writing-Files/
+├── 01-introduction-tonNode.js/
+│   └── introduction-to-node.js.md
+├── 02-reading-and-writing-files/
 │   ├── sync-way.js
 │   ├── async-way.js
 │   ├── input.txt
 │   ├── sync-output.txt
 │   ├── async-output.txt
-│   └── Reading-and-Writing-Files.md
-├── 03-Creating-web-server/
+│   └── reading-and-writing-files.md
+├── 03-creating-web-server/
 │   ├── App.js
-│   └── Creating-web-server.md
-├── 04-Building-simple-api/
+│   └── creating-web-server.md
+├── 04-building-simple-api/
 │   ├── App.js
 │   ├── data.json
-│   └── Building-simple-api.md
-├── 05-Parsing-variables-from-url/
+│   └── building-simple-api.md
+├── 05-parsing-variables-from-url/
 │   ├── App.js
-│   └── Parsing-variables-from-url.md
-├── 06-Introduction-to-NPM/
+│   └── parsing-variables-from-url.md
+├── 06-introduction-to-npm/
 │   ├── App.js
 │   ├── package.json
 │   ├── package-lock.json
 │   ├── .gitignore
-│   └── Introduction-to-NPM.md
+│   └── introduction-to-npm.md
 └── README.md
 ```
 
@@ -255,12 +255,12 @@ nodejs-learning/
 
 Follow the modules in order:
 
-1. **Start Here**: [Introduction to Node.js](./01-Introduction-to-Node.js/Introduction-to-Node.js.md)
-2. **File Operations**: [Reading and Writing Files](./02-Reading-and-Writing-Files/Reading-and-Writing-Files.md)
-3. **Web Servers**: [Creating Web Server](./03-Creating-web-server/Creating-web-server.md)
-4. **APIs**: [Building Simple API](./04-Building-simple-api/Building-simple-api.md)
-5. **URL Parsing**: [Parsing Variables from URL](./05-Parsing-variables-from-url/Parsing-variables-from-url.md)
-6. **Package Management**: [Introduction to NPM](./06-Introduction-to-NPM/Introduction-to-NPM.md)
+1. **Start Here**: [Introduction to Node.js](./01-introduction-to-node.js/introduction-to-node.md)
+2. **File Operations**: [Reading and Writing Files](./02-reading-and-writing-files/reading-and-writing-files.md)
+3. **Web Servers**: [Creating Web Server](./03-creating-web-server/creating-web-server.md)
+4. **APIs**: [Building Simple API](./04-building-simple-api/building-simple-api.md)
+5. **URL Parsing**: [Parsing Variables from URL](./05-parsing-variables-from-url/parsing-variables-from-url.md)
+6. **Package Management**: [Introduction to NPM](./06-introduction-to-npm/introduction-to-npm.md)
 
 ### Running Examples
 
